@@ -1,0 +1,149 @@
+/* ======================================================
+   ESTILOS GERAIS DO SISTEMA
+====================================================== */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* ======================================================
+   TOPBAR
+====================================================== */
+.topbar {
+  background: #1976d2;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px #0003;
+}
+
+.topbar button {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.topbar button:hover {
+  background: #c62828;
+}
+
+/* ======================================================
+   DASHBOARD CARDS
+====================================================== */
+
+#dashboard {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.dash-card {
+  background: white;
+  padding: 18px;
+  width: 160px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px #0002;
+  text-align: center;
+  border-left: 5px solid #1976d2;
+}
+
+.dash-card h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #444;
+}
+
+.dash-card p {
+  margin: 8px 0 0 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #1976d2;
+}
+
+/* ======================================================
+   FILTROS
+====================================================== */
+#filtros select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+#filtros button {
+  padding: 8px 18px;
+  background: #1976d2;
+  border-radius: 6px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#filtros button:hover {
+  background: #145ea8;
+}
+
+/* ======================================================
+   CARDS DOS CHAMADOS
+====================================================== */
+
+.ticket-card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px #0002;
+  border-left: 6px solid #1976d2;
+}
+
+.ticket-card h3 {
+  margin-top: 0;
+  color: #1976d2;
+}
+
+.ticket-card p {
+  margin: 6px 0;
+}
+
+.ticket-card button {
+  padding: 7px 12px;
+  margin-right: 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Cores dos botões */
+.ticket-card button:nth-child(1) { background: #1976d2; color: white; } /* Chat */
+.ticket-card button:nth-child(2) { background: #9c27b0; color: white; } /* Atribuir */
+.ticket-card button:nth-child(3) { background: #ff9800; color: white; } /* Status */
+.ticket-card button:nth-child(4) { background: #e53935; color: white; } /* Excluir */
+
+.ticket-card button:hover {
+  opacity: 0.85;
+}
+
+/* ======================================================
+   RESPONSIVIDADE
+====================================================== */
+
+@media (max-width: 600px) {
+  .dash-card {
+    width: 100%;
+  }
+  
+  #filtros select {
+    margin-bottom: 10px;
+  }
+}

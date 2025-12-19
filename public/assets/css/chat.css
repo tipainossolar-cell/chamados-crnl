@@ -1,0 +1,168 @@
+/* ===============================
+   BASE
+================================= */
+body {
+  margin: 0;
+  background: #eef2f7;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.topbar {
+  background: #1565c0;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 17px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.topbar button {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.topbar button:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+/* ===============================
+   CONTAINER DO CHAT
+================================= */
+.chat-container {
+  padding: 20px;
+  height: calc(100vh - 170px);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ===============================
+   BOLHAS DE MENSAGEM
+================================= */
+.bubble {
+  max-width: 75%;
+  padding: 12px 15px 18px 15px; /* 👈 mais espaço embaixo */
+  border-radius: 15px;
+  line-height: 1.4;
+  font-size: 15px;
+  position: relative;
+}
+
+
+/* Usuário comum (lado direito) */
+.mine {
+  background: #1976d2;
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+/* Técnico/Admin (lado esquerdo) */
+.other {
+  background: #ffffff;
+  color: #222;
+  margin-right: auto;
+  border-bottom-left-radius: 4px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/* Nome acima das mensagens do técnico */
+.other .name {
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #0d47a1;
+}
+
+/* Timestamp */
+.timestamp {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.8);
+  text-align: right;
+}
+
+.other .timestamp {
+  color: #666;
+}
+
+/* Animação */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===============================
+   ÁREA DE INPUT
+================================= */
+.chat-input {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #ffffff;
+  padding: 12px 15px;
+  display: flex;
+  gap: 12px;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.15);
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #bbb;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.chat-input input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 4px rgba(25, 118, 210, 0.5);
+}
+
+.chat-input button {
+  padding: 12px 20px;
+  background: #1976d2;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.chat-input button:hover {
+  background: #0d47a1;
+  transform: translateY(-1px);
+}
+.chat-image {
+  max-width: 220px;
+  border-radius: 10px;
+  margin-top: 5px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+.chat-image:hover {
+  opacity: 0.9;
+}
+.mine {
+  padding-bottom: 20px;
+}
+
+.other {
+  padding-bottom: 20px;
+}

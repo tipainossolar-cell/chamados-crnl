@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helpdesk - Meus Chamados</title>
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/tickets.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <h2>Meus Chamados</h2>
+    <button id="logoutBtn">Sair</button>
+  </header>
+
+  <main>
+    <button id="novoChamadoBtn" class="btn-primary">+ Novo Chamado</button>
+
+    <div id="listaChamados" class="tickets-list"></div>
+  </main>
+
+  <!-- Modal Novo Chamado -->
+  <div id="modalChamado" class="modal hidden">
+    <div class="modal-content">
+      <h3>Abrir Novo Chamado</h3>
+
+      <form id="formNovoChamado">
+        <input type="text" id="titulo" placeholder="Título do problema" required />
+        <textarea id="descricao" placeholder="Descrição detalhada" required></textarea>
+
+        <select id="setor" required>
+          <option value="">Selecione o setor</option>
+          <option value="Recepção">Recepção</option>
+          <option value="Financeiro">Financeiro</option>
+          <option value="RH">RH</option>
+          <option value="TI">TI</option>
+        </select>
+
+        <select id="prioridade">
+          <option value="baixa">Baixa</option>
+          <option value="media" selected>Média</option>
+          <option value="alta">Alta</option>
+          <option value="urgente">Urgente</option>
+        </select>
+
+        <button type="submit" class="btn-primary">Criar Chamado</button>
+      </form>
+
+      <button id="modalClose">Fechar</button>
+    </div>
+  </div>
+
+  <script src="assets/js/tickets.js"></script>
+</body>
+</html>

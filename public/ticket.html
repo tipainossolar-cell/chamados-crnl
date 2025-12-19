@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chamado - Chat</title>
+  <link rel="stylesheet" href="assets/css/chat.css" />
+
+  <!-- Socket.IO -->
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+</head>
+
+<body>
+
+  <header class="topbar">
+    <button onclick="window.history.back()">⬅ Voltar</button>
+    <h2 id="tituloChamado">Chamado</h2>
+    <button id="logoutBtn">Sair</button>
+  </header>
+
+  <main>
+    <div id="chatContainer" class="chat-container"></div>
+
+<div id="typingIndicator" class="typing hidden">Digitando...</div>
+
+    <div class="chat-input">
+      <input type="file" id="imagemInput" accept="image/*" style="display:none">
+<button onclick="document.getElementById('imagemInput').click()">📎</button>
+
+      <input type="text" id="mensagemInput" placeholder="Digite sua mensagem..." />
+      <button id="enviarBtn">Enviar</button>
+    </div>
+  </main>
+
+  <script src="assets/js/chat.js"></script>
+</body>
+</html>

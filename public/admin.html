@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Administrativo</title>
+  <link rel="stylesheet" href="assets/css/global.css" />
+</head>
+
+<body>
+
+  <header class="topbar">
+    <h2>Painel de Administração</h2>
+    <button id="logoutBtn">Sair</button>
+  </header>
+
+  <main style="padding: 20px;">
+
+    <!-- DASHBOARD -->
+    <h3>Dashboard</h3>
+
+    <div id="dashboard" style="
+      display: flex;
+      gap: 15px;
+      margin-bottom: 25px;
+      flex-wrap: wrap;
+    "></div>
+
+    <!-- FILTROS -->
+    <h3>Filtros</h3>
+
+    <div id="filtros" style="margin-bottom: 20px;">
+
+      <select id="filtroStatus">
+        <option value="">Status (Todos)</option>
+        <option value="novo">Novo</option>
+        <option value="em_atendimento">Em Atendimento</option>
+        <option value="resolvido">Resolvido</option>
+        <option value="fechado">Fechado</option>
+      </select>
+
+      <select id="filtroPrioridade">
+        <option value="">Prioridade (Todas)</option>
+        <option value="baixa">Baixa</option>
+        <option value="media">Média</option>
+        <option value="alta">Alta</option>
+        <option value="urgente">Urgente</option>
+      </select>
+
+      <select id="filtroTecnico">
+        <option value="">Técnico (Todos)</option>
+      </select>
+
+      <button onclick="carregarChamadosAdmin()">Aplicar Filtros</button>
+    </div>
+
+    <!-- LISTA DE CHAMADOS -->
+    <h3>Chamados do Sistema</h3>
+    <div id="listaAdminTickets"></div>
+
+  </main>
+
+  <script src="assets/js/admin.js"></script>
+
+</body>
+</html>
